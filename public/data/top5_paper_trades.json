@@ -2014,5 +2014,62 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-02",
+    "timestamp": "2026-12-02T12:37:21.331718+00:00",
+    "target": [
+      "AMGN",
+      "EXPD",
+      "GILD",
+      "LLY",
+      "WAT"
+    ],
+    "portfolio_value": 78087.15,
+    "orders": [
+      {
+        "symbol": "WST",
+        "side": "sell",
+        "qty": 42,
+        "order_id": "b1f144ae-095f-43f4-ad70-34ecf445c5c2",
+        "status": "OrderStatus.PENDING_NEW"
+      },
+      {
+        "symbol": "EXPD",
+        "side": "sell",
+        "qty": 1,
+        "order_id": "9c745af0-ffc3-4a80-a773-e3b4cc266afd",
+        "status": "OrderStatus.PENDING_NEW"
+      },
+      {
+        "symbol": "LLY",
+        "side": "buy",
+        "qty": 11,
+        "order_id": "8913380c-6ed5-4946-89ba-5eb2733bc506",
+        "status": "OrderStatus.PENDING_NEW"
+      },
+      {
+        "symbol": "GILD",
+        "side": "buy",
+        "qty": 2,
+        "order_id": "87a61a41-3daa-4005-beb5-264fdb59891e",
+        "status": "OrderStatus.PENDING_NEW"
+      },
+      {
+        "symbol": "AMGN",
+        "side": "buy",
+        "qty": 1,
+        "order_id": "86f9226a-a128-4f24-8c82-2eecbcaa1266",
+        "status": "OrderStatus.PENDING_NEW"
+      },
+      {
+        "symbol": "WAT",
+        "side": "buy",
+        "qty": 1,
+        "order_id": "45e7fd7c-7f5c-4b4f-a9b8-1698162fa599",
+        "status": "OrderStatus.PENDING_NEW"
+      }
+    ],
+    "dry_run": false
   }
 ]
