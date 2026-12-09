@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-08T07:48:31.251409+00:00",
+  "generated_at": "2026-12-09T06:56:03.483118+00:00",
   "live_start": "2026-01-02",
   "strategy_label": "Top-5 (S&P500 프로덕션 점수 — 모멘텀+퀄리티+섹터+리스크, 동일가중, 3일 확정)",
   "source": "notional_simulation_ci",
   "note": "노셔널 시뮬레이션(가상). 프로덕션 점수 구성 미러(quality는 현재 스냅샷→백필 경미 look-ahead). Alpaca 실계좌 아님.",
   "summary": {
-    "total_return": 0.465155,
-    "days": 234,
+    "total_return": 0.468269,
+    "days": 235,
     "cagr": null,
     "sharpe": null,
     "mdd": -0.235061,
-    "last_date": "2026-12-07",
-    "last_equity": 1.465155
+    "last_date": "2026-12-08",
+    "last_equity": 1.468269
   },
   "current_portfolio": {
     "AMGN": 0.2,
@@ -82,7 +82,7 @@
       "equity": 1.071101,
       "daily_return": 0.014661,
       "drawdown": 0.0,
-      "benchmark": 1.017551,
+      "benchmark": 1.01755,
       "regime": "sim",
       "stock_exposure": 1.0
     },
@@ -145,7 +145,7 @@
       "equity": 1.080258,
       "daily_return": -0.009,
       "drawdown": -0.009,
-      "benchmark": 1.008504,
+      "benchmark": 1.008505,
       "regime": "sim",
       "stock_exposure": 1.0
     },
@@ -268,7 +268,7 @@
     },
     {
       "date": "2026-02-11",
-      "equity": 1.183455,
+      "equity": 1.183456,
       "daily_return": 0.001435,
       "drawdown": -0.015042,
       "benchmark": 1.012867,
@@ -349,7 +349,7 @@
     },
     {
       "date": "2026-02-25",
-      "equity": 1.187247,
+      "equity": 1.187248,
       "daily_return": 0.038287,
       "drawdown": -0.011886,
       "benchmark": 1.014608,
@@ -394,7 +394,7 @@
     },
     {
       "date": "2026-03-04",
-      "equity": 1.082333,
+      "equity": 1.082334,
       "daily_return": 0.009618,
       "drawdown": -0.099203,
       "benchmark": 1.002869,
@@ -405,7 +405,7 @@
       "date": "2026-03-05",
       "equity": 1.054011,
       "daily_return": -0.026168,
-      "drawdown": -0.122776,
+      "drawdown": -0.122775,
       "benchmark": 0.997277,
       "regime": "sim",
       "stock_exposure": 1.0
@@ -439,7 +439,7 @@
     },
     {
       "date": "2026-03-11",
-      "equity": 1.068156,
+      "equity": 1.068157,
       "daily_return": 0.006491,
       "drawdown": -0.111002,
       "benchmark": 0.989988,
@@ -493,7 +493,7 @@
     },
     {
       "date": "2026-03-19",
-      "equity": 1.083036,
+      "equity": 1.083037,
       "daily_return": 0.01329,
       "drawdown": -0.098618,
       "benchmark": 0.965792,
@@ -505,7 +505,7 @@
       "equity": 1.035178,
       "daily_return": -0.043807,
       "drawdown": -0.138449,
-      "benchmark": 0.951946,
+      "benchmark": 0.951947,
       "regime": "sim",
       "stock_exposure": 1.0
     },
@@ -532,7 +532,7 @@
       "equity": 1.063016,
       "daily_return": 0.000398,
       "drawdown": -0.115281,
-      "benchmark": 0.964056,
+      "benchmark": 0.964055,
       "regime": "sim",
       "stock_exposure": 1.0
     },
@@ -586,7 +586,7 @@
       "equity": 1.063503,
       "daily_return": 0.002024,
       "drawdown": -0.114875,
-      "benchmark": 0.962603,
+      "benchmark": 0.962602,
       "regime": "sim",
       "stock_exposure": 1.0
     },
@@ -595,7 +595,7 @@
       "equity": 1.089393,
       "daily_return": 0.024344,
       "drawdown": -0.093328,
-      "benchmark": 0.967152,
+      "benchmark": 0.967153,
       "regime": "sim",
       "stock_exposure": 1.0
     },
@@ -640,7 +640,7 @@
       "equity": 1.211396,
       "daily_return": 0.013468,
       "drawdown": 0.0,
-      "benchmark": 1.007031,
+      "benchmark": 1.007032,
       "regime": "sim",
       "stock_exposure": 1.0
     },
@@ -808,7 +808,7 @@
     },
     {
       "date": "2026-05-08",
-      "equity": 1.442934,
+      "equity": 1.442935,
       "daily_return": 0.014812,
       "drawdown": -0.025558,
       "benchmark": 1.082651,
@@ -1087,7 +1087,7 @@
     },
     {
       "date": "2026-06-24",
-      "equity": 1.707851,
+      "equity": 1.707852,
       "daily_return": -0.00827,
       "drawdown": -0.05844,
       "benchmark": 1.078994,
@@ -1098,7 +1098,7 @@
       "date": "2026-06-25",
       "equity": 1.75909,
       "daily_return": 0.030002,
-      "drawdown": -0.030191,
+      "drawdown": -0.030192,
       "benchmark": 1.080554,
       "regime": "sim",
       "stock_exposure": 1.0
@@ -1152,7 +1152,7 @@
       "date": "2026-07-06",
       "equity": 1.691979,
       "daily_return": 0.03918,
-      "drawdown": -0.06719,
+      "drawdown": -0.067191,
       "benchmark": 1.105541,
       "regime": "sim",
       "stock_exposure": 1.0
@@ -1186,7 +1186,7 @@
     },
     {
       "date": "2026-07-10",
-      "equity": 1.698323,
+      "equity": 1.698324,
       "daily_return": -0.005954,
       "drawdown": -0.063693,
       "benchmark": 1.110942,
@@ -1548,7 +1548,7 @@
       "date": "2026-09-04",
       "equity": 1.543073,
       "daily_return": -0.003841,
-      "drawdown": -0.149284,
+      "drawdown": -0.149285,
       "benchmark": 1.133368,
       "regime": "sim",
       "stock_exposure": 1.0
@@ -1719,7 +1719,7 @@
       "date": "2026-10-02",
       "equity": 1.654131,
       "daily_return": 0.009277,
-      "drawdown": -0.088056,
+      "drawdown": -0.088057,
       "benchmark": 1.135371,
       "regime": "sim",
       "stock_exposure": 1.0
@@ -1753,9 +1753,9 @@
     },
     {
       "date": "2026-10-08",
-      "equity": 1.692326,
+      "equity": 1.692325,
       "daily_return": 0.021993,
-      "drawdown": -0.066999,
+      "drawdown": -0.067,
       "benchmark": 1.1417,
       "regime": "sim",
       "stock_exposure": 1.0
@@ -1872,7 +1872,7 @@
       "date": "2026-10-27",
       "equity": 1.723535,
       "daily_return": -0.020302,
-      "drawdown": -0.049793,
+      "drawdown": -0.049794,
       "benchmark": 1.135401,
       "regime": "sim",
       "stock_exposure": 1.0
@@ -1917,7 +1917,7 @@
       "date": "2026-11-03",
       "equity": 1.549234,
       "daily_return": 0.003106,
-      "drawdown": -0.145887,
+      "drawdown": -0.145888,
       "benchmark": 1.112815,
       "regime": "sim",
       "stock_exposure": 1.0
@@ -2043,7 +2043,7 @@
       "date": "2026-11-23",
       "equity": 1.409818,
       "daily_return": 0.016095,
-      "drawdown": -0.222749,
+      "drawdown": -0.22275,
       "benchmark": 1.06552,
       "regime": "sim",
       "stock_exposure": 1.0
@@ -2070,7 +2070,7 @@
       "date": "2026-11-27",
       "equity": 1.420706,
       "daily_return": 0.000953,
-      "drawdown": -0.216746,
+      "drawdown": -0.216747,
       "benchmark": 1.074416,
       "regime": "sim",
       "stock_exposure": 1.0
@@ -2126,6 +2126,15 @@
       "daily_return": 0.001674,
       "drawdown": -0.192241,
       "benchmark": 1.063824,
+      "regime": "sim",
+      "stock_exposure": 1.0
+    },
+    {
+      "date": "2026-12-08",
+      "equity": 1.468269,
+      "daily_return": 0.002125,
+      "drawdown": -0.190525,
+      "benchmark": 1.068574,
       "regime": "sim",
       "stock_exposure": 1.0
     }
