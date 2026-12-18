@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-17T02:48:44.148183+00:00",
+  "generated_at": "2026-12-18T01:46:17.865351+00:00",
   "live_start": "2026-06-25",
   "strategy_label": "Top-5 전향 검증 (Alpaca 페이퍼 실계좌 · 브로커 검증)",
   "source": "alpaca_top5_paper",
   "baseline_equity": 100000.0,
   "summary": {
-    "total_return": -0.241911,
-    "days": 119,
-    "cagr": -0.443725,
-    "sharpe": -1.474,
-    "mdd": -0.248004,
-    "last_date": "2026-12-16",
-    "last_equity": 0.758089
+    "total_return": -0.234874,
+    "days": 120,
+    "cagr": -0.430047,
+    "sharpe": -1.4326,
+    "mdd": -0.248003,
+    "last_date": "2026-12-17",
+    "last_equity": 0.765126
   },
-  "account_value": 75808.91,
+  "account_value": 76512.63,
   "cash": -102.05,
   "current_portfolio": {
-    "AMGN": 0.196161,
-    "GILD": 0.185868,
-    "LH": 0.210363,
-    "LLY": 0.193043,
-    "REGN": 0.215911
+    "AMGN": 0.198869,
+    "GILD": 0.185895,
+    "LH": 0.20963,
+    "LLY": 0.189499,
+    "REGN": 0.21744
   },
   "regime_bucket": "live",
   "stock_exposure": 1.0013,
@@ -1082,17 +1082,26 @@
       "date": "2026-12-12",
       "equity": 0.75501,
       "daily_return": -0.029472,
-      "drawdown": -0.248004,
+      "drawdown": -0.248003,
       "benchmark": 0.962878,
       "regime": "live",
       "stock_exposure": 1.0013
     },
     {
       "date": "2026-12-16",
-      "equity": 0.758089,
-      "daily_return": 0.004079,
-      "drawdown": -0.244936,
+      "equity": 0.759158,
+      "daily_return": 0.005494,
+      "drawdown": -0.243871,
       "benchmark": 0.9504,
+      "regime": "live",
+      "stock_exposure": 1.0013
+    },
+    {
+      "date": "2026-12-17",
+      "equity": 0.765126,
+      "daily_return": 0.007861,
+      "drawdown": -0.237927,
+      "benchmark": NaN,
       "regime": "live",
       "stock_exposure": 1.0013
     }
