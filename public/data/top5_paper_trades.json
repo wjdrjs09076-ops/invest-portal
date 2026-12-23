@@ -2299,5 +2299,62 @@
       }
     ],
     "dry_run": false
+  },
+  {
+    "date": "2026-12-23",
+    "timestamp": "2026-12-23T20:08:38.498169+00:00",
+    "target": [
+      "GILD",
+      "LH",
+      "MSI",
+      "REGN",
+      "VTRS"
+    ],
+    "portfolio_value": 76617.81,
+    "orders": [
+      {
+        "symbol": "PAYC",
+        "side": "sell",
+        "qty": 63,
+        "order_id": "a1f2ca5b-86a5-465c-a3bc-7fd3f317106e",
+        "status": "OrderStatus.PENDING_NEW"
+      },
+      {
+        "symbol": "GILD",
+        "side": "sell",
+        "qty": 4,
+        "order_id": "917033e3-1f2d-48d6-bd23-ca6b8e44d7cd",
+        "status": "OrderStatus.PENDING_NEW"
+      },
+      {
+        "symbol": "MSI",
+        "side": "buy",
+        "qty": 26,
+        "order_id": "bd392e7d-4d18-499c-883a-9125e5f0f722",
+        "status": "OrderStatus.PENDING_NEW"
+      },
+      {
+        "symbol": "REGN",
+        "side": "buy",
+        "qty": 1,
+        "order_id": "f792a88c-5eae-408f-b51c-042785adddb3",
+        "status": "OrderStatus.PENDING_NEW"
+      },
+      {
+        "symbol": "LH",
+        "side": "buy",
+        "qty": 1,
+        "order_id": "eb0fee42-3847-4aff-b49a-cc0abb229b9f",
+        "status": "OrderStatus.PENDING_NEW"
+      },
+      {
+        "symbol": "VTRS",
+        "side": "buy",
+        "qty": 6,
+        "order_id": "9ad3676d-8400-4c7d-b656-2cb117425490",
+        "status": "OrderStatus.PENDING_NEW"
+      }
+    ],
+    "dry_run": false
   }
 ]
