@@ -1,27 +1,27 @@
 {
-  "generated_at": "2026-12-25T02:46:05.414834+00:00",
+  "generated_at": "2026-12-26T02:38:24.001939+00:00",
   "live_start": "2026-06-25",
   "strategy_label": "Top-5 전향 검증 (Alpaca 페이퍼 실계좌 · 브로커 검증)",
   "source": "alpaca_top5_paper",
   "baseline_equity": 100000.0,
   "summary": {
-    "total_return": -0.228716,
-    "days": 125,
-    "cagr": -0.407588,
-    "sharpe": -1.3836,
+    "total_return": -0.229827,
+    "days": 126,
+    "cagr": -0.406834,
+    "sharpe": -1.3869,
     "mdd": -0.248003,
-    "last_date": "2026-12-24",
-    "last_equity": 0.771284
+    "last_date": "2026-12-25",
+    "last_equity": 0.770173
   },
-  "account_value": 77128.35,
+  "account_value": 77017.34,
   "cash": 98.07,
   "current_portfolio": {
-    "GILD": 0.195586,
-    "LH": 0.207619,
-    "MSI": 0.191709,
-    "REGN": 0.204582,
-    "VTRS": 0.199232,
-    "CASH": 0.001272
+    "GILD": 0.195104,
+    "LH": 0.207919,
+    "MSI": 0.191985,
+    "REGN": 0.204404,
+    "VTRS": 0.199315,
+    "CASH": 0.001273
   },
   "regime_bucket": "live",
   "stock_exposure": 0.9987,
@@ -112,7 +112,7 @@
       "equity": 0.915124,
       "daily_return": 0.014553,
       "drawdown": -0.088528,
-      "benchmark": 1.015117,
+      "benchmark": 1.015116,
       "regime": "live",
       "stock_exposure": 0.9987
     },
@@ -436,7 +436,7 @@
       "equity": 0.843604,
       "daily_return": -0.010652,
       "drawdown": -0.159763,
-      "benchmark": 1.047733,
+      "benchmark": 1.047732,
       "regime": "live",
       "stock_exposure": 0.9987
     },
@@ -454,7 +454,7 @@
       "equity": 0.846834,
       "daily_return": -0.004295,
       "drawdown": -0.156546,
-      "benchmark": 1.037424,
+      "benchmark": 1.037423,
       "regime": "live",
       "stock_exposure": 0.9987
     },
@@ -481,7 +481,7 @@
       "equity": 0.849107,
       "daily_return": -0.003922,
       "drawdown": -0.154282,
-      "benchmark": 1.048877,
+      "benchmark": 1.048876,
       "regime": "live",
       "stock_exposure": 0.9987
     },
@@ -490,7 +490,7 @@
       "equity": 0.849107,
       "daily_return": 0.0,
       "drawdown": -0.154282,
-      "benchmark": 1.048877,
+      "benchmark": 1.048876,
       "regime": "live",
       "stock_exposure": 0.9987
     },
@@ -688,7 +688,7 @@
       "equity": 0.905777,
       "daily_return": 0.004008,
       "drawdown": -0.097838,
-      "benchmark": 1.061079,
+      "benchmark": 1.061078,
       "regime": "live",
       "stock_exposure": 0.9987
     },
@@ -796,7 +796,7 @@
       "equity": 0.950102,
       "daily_return": 0.012119,
       "drawdown": -0.05369,
-      "benchmark": 1.037529,
+      "benchmark": 1.037528,
       "regime": "live",
       "stock_exposure": 0.9987
     },
@@ -814,7 +814,7 @@
       "equity": 0.943047,
       "daily_return": -0.020631,
       "drawdown": -0.060717,
-      "benchmark": 1.050758,
+      "benchmark": 1.050757,
       "regime": "live",
       "stock_exposure": 0.9987
     },
@@ -1030,7 +1030,7 @@
       "equity": 0.7846,
       "daily_return": -0.005845,
       "drawdown": -0.218531,
-      "benchmark": 1.009146,
+      "benchmark": 1.009145,
       "regime": "live",
       "stock_exposure": 0.9987
     },
@@ -1102,7 +1102,7 @@
       "equity": 0.760592,
       "daily_return": 0.001889,
       "drawdown": -0.242444,
-      "benchmark": 0.981787,
+      "benchmark": 0.981786,
       "regime": "live",
       "stock_exposure": 0.9987
     },
@@ -1129,7 +1129,7 @@
       "equity": 0.767451,
       "daily_return": 0.009476,
       "drawdown": -0.235612,
-      "benchmark": 0.998082,
+      "benchmark": 0.998081,
       "regime": "live",
       "stock_exposure": 0.9987
     },
@@ -1144,9 +1144,18 @@
     },
     {
       "date": "2026-12-24",
-      "equity": 0.771284,
-      "daily_return": 0.007161,
-      "drawdown": -0.231795,
+      "equity": 0.770173,
+      "daily_return": 0.005711,
+      "drawdown": -0.2329,
+      "benchmark": 1.013874,
+      "regime": "live",
+      "stock_exposure": 0.9987
+    },
+    {
+      "date": "2026-12-25",
+      "equity": 0.770173,
+      "daily_return": 0.0,
+      "drawdown": -0.2329,
       "benchmark": 1.013874,
       "regime": "live",
       "stock_exposure": 0.9987
