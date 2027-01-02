@@ -1,35 +1,35 @@
 {
-  "generated_at": "2027-01-01T02:25:50.252592+00:00",
+  "generated_at": "2027-01-02T02:24:46.638170+00:00",
   "live_start": "2026-06-15",
   "strategy_label": "Alpaca Paper Account (live equity, MA200+VIX regime overlay)",
   "source": "alpaca_account_equity",
   "baseline_equity": 95089.25,
   "summary": {
-    "total_return": -0.298788,
-    "days": 138,
-    "cagr": -0.476993,
-    "sharpe": -0.6614,
-    "mdd": -0.522565,
-    "last_date": "2026-12-31",
-    "last_equity": 0.701212
+    "total_return": -0.298345,
+    "days": 139,
+    "cagr": -0.473947,
+    "sharpe": -0.6408,
+    "mdd": -0.523745,
+    "last_date": "2027-01-01",
+    "last_equity": 0.701655
   },
-  "account_value": 66677.69,
+  "account_value": 66719.82,
   "cash": -1421.95,
   "current_portfolio": {
-    "AESI": 0.028935,
-    "AVNS": 0.217002,
-    "BTSG": 0.118482,
-    "CIEN": 0.045568,
-    "IRDM": 0.085033,
-    "MYRG": 0.057286,
-    "NVRI": 0.0954,
-    "NVT": 0.073036,
-    "REX": 0.076105,
-    "SNDK": 0.030111,
-    "SNEX": 0.022046,
-    "SPHR": 0.075123,
-    "UNIT": 0.045445,
-    "WDC": 0.051753
+    "AESI": 0.028916,
+    "AVNS": 0.216865,
+    "BTSG": 0.118407,
+    "CIEN": 0.045756,
+    "IRDM": 0.08498,
+    "MYRG": 0.05725,
+    "NVRI": 0.09534,
+    "NVT": 0.07299,
+    "REX": 0.076057,
+    "SNDK": 0.030133,
+    "SNEX": 0.022492,
+    "SPHR": 0.075076,
+    "UNIT": 0.045184,
+    "WDC": 0.051866
   },
   "regime_bucket": "risk_on",
   "stock_exposure": 1.0213,
@@ -183,7 +183,7 @@
       "equity": 0.949622,
       "daily_return": -0.01896,
       "drawdown": -0.07676,
-      "benchmark": 0.99312,
+      "benchmark": 0.993119,
       "regime": "live",
       "stock_exposure": 1.0213
     },
@@ -273,7 +273,7 @@
       "equity": 0.925453,
       "daily_return": 0.034087,
       "drawdown": -0.100257,
-      "benchmark": 0.993877,
+      "benchmark": 0.993876,
       "regime": "live",
       "stock_exposure": 1.0213
     },
@@ -291,7 +291,7 @@
       "equity": 0.915771,
       "daily_return": -0.010961,
       "drawdown": -0.10967,
-      "benchmark": 0.980462,
+      "benchmark": 0.980461,
       "regime": "live",
       "stock_exposure": 1.0213
     },
@@ -327,7 +327,7 @@
       "equity": 0.852123,
       "daily_return": 0.0,
       "drawdown": -0.17155,
-      "benchmark": 0.96888,
+      "benchmark": 0.968879,
       "regime": "live",
       "stock_exposure": 1.0213
     },
@@ -336,7 +336,7 @@
       "equity": 0.86613,
       "daily_return": 0.016438,
       "drawdown": -0.157932,
-      "benchmark": 0.985124,
+      "benchmark": 0.985123,
       "regime": "live",
       "stock_exposure": 1.0213
     },
@@ -417,7 +417,7 @@
       "equity": 0.874577,
       "daily_return": 0.028127,
       "drawdown": -0.14972,
-      "benchmark": 1.026033,
+      "benchmark": 1.026032,
       "regime": "live",
       "stock_exposure": 1.0213
     },
@@ -480,7 +480,7 @@
       "equity": 0.714469,
       "daily_return": -0.002496,
       "drawdown": -0.30538,
-      "benchmark": 1.017041,
+      "benchmark": 1.01704,
       "regime": "live",
       "stock_exposure": 1.0213
     },
@@ -624,7 +624,7 @@
       "equity": 0.68468,
       "daily_return": -0.000444,
       "drawdown": -0.334341,
-      "benchmark": 1.005977,
+      "benchmark": 1.005976,
       "regime": "live",
       "stock_exposure": 1.0213
     },
@@ -732,7 +732,7 @@
       "equity": 0.682937,
       "daily_return": 0.004691,
       "drawdown": -0.336036,
-      "benchmark": 1.017263,
+      "benchmark": 1.017262,
       "regime": "live",
       "stock_exposure": 1.0213
     },
@@ -1269,10 +1269,19 @@
     },
     {
       "date": "2026-12-31",
-      "equity": 0.701212,
-      "daily_return": 0.41273,
-      "drawdown": -0.318269,
-      "benchmark": NaN,
+      "equity": 0.489864,
+      "daily_return": -0.013072,
+      "drawdown": -0.523745,
+      "benchmark": 0.96637,
+      "regime": "live",
+      "stock_exposure": 1.0213
+    },
+    {
+      "date": "2027-01-01",
+      "equity": 0.701655,
+      "daily_return": 0.432346,
+      "drawdown": -0.317838,
+      "benchmark": 0.96637,
       "regime": "live",
       "stock_exposure": 1.0213
     }
